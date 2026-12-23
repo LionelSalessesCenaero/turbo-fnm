@@ -775,5 +775,32 @@ a:focus {
   }
 }
 
+.method-boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.method-box {
+  min-height: 130px;
+  margin-bottom: 0 !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.method-figure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.method-figure img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+}
 
 
