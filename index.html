@@ -374,7 +374,7 @@
 </section>
 
 <!-- ========================= Methodology -->
-  <section class="hero is-fullheight is-light">
+  <!--<section class="hero is-fullheight is-light">
   <div class="hero-body">
     <div class="container">
       <div class="columns is-vcentered">
@@ -402,26 +402,13 @@
             <img src="static/images/dataset-table-opt.png" alt="Teaser figure">
           </figure>
         </div>
-
-        <!-- <div class="column is-6">
-          <figure class="image">
-            <img src="static/images/FNM-arch-opt.png" alt="Teaser figure">
-          </figure>
-        </div>
-
-        <div class="column is-6">
-          <figure class="image">
-            <img src="static/images/ens-avg-opt.png" alt="Teaser figure">
-          </figure>
-        </div>
-        -->
       </div>
     </div>
   </div>
-</section>
+</section>-->
 
 
-<section class="section has-background-white-bis">
+<!--<section class="section has-background-white-bis">
   <div class="container">
     <div class="columns is-centered">
       <div class="column is-10">
@@ -436,9 +423,9 @@
       </div>
     </div>
   </div>
-</section>
+</section>-->
 
-<section class="section">
+<!--<section class="section">
   <div class="container">
     <div class="columns is-centered">
       <div class="column is-10">
@@ -470,7 +457,44 @@
       </div>
     </div>
   </div>
+</section>-->
+
+<section class="section">
+  <div class="container">
+    <h2 class="title is-4">Method</h2>
+
+    <div class="columns is-variable is-6 is-vcentered">
+      <div class="column is-5">
+        <div class="method-boxes">
+          <div class="box method-box">
+            <h3 class="title is-6">Input</h3>
+            <p>Operating conditions <em>(α, β, d, Π)</em> and periodic time <em>t</em>.</p>
+          </div>
+
+          <div class="box method-box">
+            <h3 class="title is-6">Periodic encoding</h3>
+            <p>Time is embedded as <em>(cos(2πt/T), sin(2πt/T))</em> to remove boundary discontinuities.</p>
+          </div>
+
+          <div class="box method-box">
+            <h3 class="title is-6">p-FNM</h3>
+            <p>A vector-to-function block followed by Fourier layers learns the pressure field directly.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="column is-7">
+        <figure class="method-figure">
+          <img
+            src="static/images/FNM-arch-opt.png"
+            alt="Architecture of the p-FNM model"
+          >
+        </figure>
+      </div>
+    </div>
+  </div>
 </section>
+
 
 <section class="section has-background-white-bis">
   <div class="container">
